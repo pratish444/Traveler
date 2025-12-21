@@ -43,6 +43,7 @@ object AppModule {
     fun provideSharedPreferences(
         @ApplicationContext context: Context
     ): SharedPreferences {
+        // âœ… Using Constants.PREFS_NAME to match your existing setup
         return context.getSharedPreferences(Constants.PREFS_NAME, Context.MODE_PRIVATE)
     }
 }
