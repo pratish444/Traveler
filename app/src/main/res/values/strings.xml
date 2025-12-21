@@ -1,3 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">traveler</string>
+    <string name="app_name">Traveler</string>
+    <string name="notification_channel_name">Booking Requests</string>
+    <string name="notification_channel_description">Notifications for new booking requests</string>
 </resources>
