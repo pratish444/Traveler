@@ -80,12 +80,12 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.10.0")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.10.0")
 
-    /* -------------------- HILT (KSP 🔥) -------------------- */
+    /* -------------------- HILT (KSP) -------------------- */
     implementation("com.google.dagger:hilt-android:2.51.1")
     ksp("com.google.dagger:hilt-compiler:2.51.1")
     implementation("androidx.hilt:hilt-navigation-compose:1.2.0")
 
-    /* -------------------- FIREBASE -------------------- */
+    /* -------------------- FIREBASE (NO FUNCTIONS) -------------------- */
     implementation(platform("com.google.firebase:firebase-bom:33.7.0"))
     implementation("com.google.firebase:firebase-auth-ktx")
     implementation("com.google.firebase:firebase-firestore-ktx")
